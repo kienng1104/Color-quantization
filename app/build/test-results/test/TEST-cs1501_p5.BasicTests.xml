@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cs1501_p5.BasicTests" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-04-17T04:18:20" hostname="Relic.local" time="0.013">
+  <properties/>
+  <testcase name="Basic quantizeTo2DArray" classname="cs1501_p5.BasicTests" time="0.009"/>
+  <testcase name="Basic Circular hue" classname="cs1501_p5.BasicTests" time="0.001"/>
+  <testcase name="Basic Squared Euclidean" classname="cs1501_p5.BasicTests" time="0.001"/>
+  <testcase name="Basic Bucketing generateColorPalette" classname="cs1501_p5.BasicTests" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

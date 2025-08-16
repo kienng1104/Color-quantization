@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cs1501_p5.ComprehensiveTests" tests="15" skipped="0" failures="0" errors="0" timestamp="2025-04-17T04:18:20" hostname="Relic.local" time="0.201">
+  <properties/>
+  <testcase name="Edge Cases - Empty Image" classname="cs1501_p5.ComprehensiveTests" time="0.001"/>
+  <testcase name="BucketingMapGenerator - Color Palette Generation" classname="cs1501_p5.ComprehensiveTests" time="0.0"/>
+  <testcase name="Edge Cases - Single Color Image" classname="cs1501_p5.ComprehensiveTests" time="0.001"/>
+  <testcase name="BucketingMapGenerator - Color Map Generation" classname="cs1501_p5.ComprehensiveTests" time="0.0"/>
+  <testcase name="ClusteringMapGenerator - Initial Palette with Euclidean" classname="cs1501_p5.ComprehensiveTests" time="0.001"/>
+  <testcase name="ClusteringMapGenerator - Color Map Generation with Euclidean" classname="cs1501_p5.ComprehensiveTests" time="0.0"/>
+  <testcase name="ColorQuantizer - Quantization to 2D Array with Clustering Hue" classname="cs1501_p5.ComprehensiveTests" time="0.0"/>
+  <testcase name="ColorQuantizer - Quantization to 2D Array with Clustering Euclidean" classname="cs1501_p5.ComprehensiveTests" time="0.001"/>
+  <testcase name="ColorQuantizer - Quantization to 2D Array with Bucketing" classname="cs1501_p5.ComprehensiveTests" time="0.0"/>
+  <testcase name="Squared Euclidean Distance - Basic Tests" classname="cs1501_p5.ComprehensiveTests" time="0.001"/>
+  <testcase name="Edge Cases - Invalid Arguments" classname="cs1501_p5.ComprehensiveTests" time="0.001"/>
+  <testcase name="Circular Hue Distance - Basic Tests" classname="cs1501_p5.ComprehensiveTests" time="0.0"/>
+  <testcase name="ClusteringMapGenerator - Color Map Generation with Hue" classname="cs1501_p5.ComprehensiveTests" time="0.001"/>
+  <testcase name="ColorQuantizer - BMP File Output" classname="cs1501_p5.ComprehensiveTests" time="0.187"/>
+  <testcase name="ClusteringMapGenerator - Initial Palette with Circular Hue" classname="cs1501_p5.ComprehensiveTests" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
